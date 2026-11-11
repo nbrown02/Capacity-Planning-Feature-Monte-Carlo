@@ -67,14 +67,12 @@ Don't confuse the project name with the project key, a common mistake! Your proj
   
 * It should then look something like this:
 
-<img width="650" height="600" alt="image" src="https://github.com/user-attachments/assets/3b88edb7-f4d5-4e0e-860e-6acd571b363c" />
+<img width="711" height="462" alt="image" src="https://github.com/user-attachments/assets/84eb6a7e-4bc2-40dc-b40f-6b56273f4da6" />
 
 * Hit 'Load' 
 * You will be prompted for a login, choose Basic and enter:
   - Your email associated with your Jira account for your username
   - Your API token you created in the Prerequisities
-
-![alt text](https://raw.githubusercontent.com/nbrown02/FlowViz-Jira/main/Screenshots/Login2.png)
 
 * Then hit 'Connect' and wait for the data and charts to load!
 
@@ -86,7 +84,7 @@ There are two main ways to use this report:
 
 Better understand/manage expectations on delivery - by using this report you are able to define a target date and percentage likelihood outcome to aim for. You can play around with the drop down options for these two fields to see the different outcomes that could occur and how likely (or unlikely!) an outcome for a particular Feature is.
 
-<img width="844" height="448" alt="image" src="https://github.com/user-attachments/assets/cb993eae-caf5-4143-a5cb-24c69ac699ae" />
+![alt text](https://raw.githubusercontent.com/nbrown02/Capacity-Planning-Feature-Monte-Carlo/refs/heads/main/Screenshots/feature-monte-carlo.gif)
 
 Understand the impact WIP has on delivery - the problem with forecasting at Feature level is that it typically assumes one feature is worked on sequentially in priority order by a team, which is simply not the reality we face. It is underestimated just how much of an impact Feature WIP has on teams. Even if a team is limiting WIP at story level, this is redundant for Feature throughput if WIP is not limited at the level above that.
 
